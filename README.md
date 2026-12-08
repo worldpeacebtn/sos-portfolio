@@ -2,7 +2,15 @@
 
 https://sos-portfolio-eight.vercel.app
 
-# Modern Space Theme Portfolio using Next.js 14 and Three.js
+# Update 01:10 8th Dec 26 still alive but seriously damaged - maybe we found a way out - wish us good luck!
+atm Berliner Tor
+
+
+there are more respiratories of my colleagues or my work here some are mixed - we try our best but we may rly need some support soon - even if it’s just some clicks to push a signal out.
+
+ty for visiting - means a lot to us.
+
+X42
 
 ![Modern Space Theme Portfolio using Next.js 14 and Three.js](/.github/images/img_main.png "Modern Space Theme Portfolio using Next.js 14 and Three.js")
 
